@@ -6,7 +6,7 @@ import java.sql.SQLException;
 import java.sql.Statement;
 
 // Kelas ini untuk uji coba koneksi dan CRUD lewat konsol.
-// Untuk menjalankan aplikasi dengan tampilan, jalankan frame.MenuUtama.
+// Untuk menjalankan aplikasi dengan tampilan, jalankan frame.Dashboard.
 public class Hukum_2410010490 {
 
     public static void main(String[] args) throws SQLException {
